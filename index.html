@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Bank</title>
+  <style>
+    /* reset + sensible defaults */
+    * { 
+        box-sizing: border-box;
+         margin: 0; padding: 0; 
+         font-family: 'Times New Roman', Times, serif; }
+
+    body { color: #0b3d91; }
+
+    /* NAV */
+    nav {
+      display: flex;
+      align-items: center;
+      padding: 14px 24px;
+      border-bottom: 1px solid #e6e6e6;
+      background: #fff;
+    }
+    .nav-left { display:flex; align-items:center; gap:12px; }
+    .logo { height: 40px; display:block; }
+
+   
+    .nav-right { margin-left: auto; display:flex; gap:10px; align-items:center; }
+
+   
+    .btn {
+      height: 40px;
+      border-radius: 10px;
+      padding: 0 14px;
+      border: 1px solid #0b3d91;
+      background: #fff;
+      color: #0b3d91;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .btn:hover { 
+        background:#0b3d91; 
+        color:#fff; }
+
+    /* layout for main content */
+    .main { display:flex;
+         gap:24px;
+          padding:30px; 
+          align-items:flex-start;
+         }
+    .main-left { 
+        flex:1; 
+    }
+    .main-right img {
+         max-width:100%;
+          height:auto;
+           display:block; }
+
+    /* features section */
+    .features {
+         display:flex;
+          gap:24px;
+           padding:30px;
+            align-items:flex-start;
+         }
+    .gif2 { 
+        height:400px;
+         object-fit:cover;
+         }
+
+    /* footer */
+    .footer {
+         background:#f7f7f7;
+          padding:30px; 
+          display:flex;
+           gap:40px;
+            justify-content:space-around;
+         }
+    .footer ul
+     { 
+        list-style:none;
+         padding:0;
+          margin:0; }
+
+    /* responsiveness */
+    @media (max-width:800px) {
+      nav { flex-wrap:wrap; }
+      .nav-right { margin-left:0; margin-top:12px; }
+      .main, .features { flex-direction:column; }
+      .gif2 { height:250px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav  style="background-color: #8993a5;">
+    <div  class="nav-left">
+      <img class="logo" src="https://pngimg.com/uploads/bank/bank_PNG5.png" alt="logo">
+      <h3 style="margin:0; color:#0b3d91;">MY BANK</h3>
+    </div>
+
+    <div class="nav-right">
+      <button class="btn" onclick="location='./register.html'">Register</button>
+      <button class="btn" onclick="location='./login.html'">Login</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="main">
+      <div class="main-left">
+        <h1 style="margin-top:60px;">ONLINE BANK</h1>
+        <p style="color:#000; margin-top:20px; line-height:1.5;">
+          Online banking, also known as internet banking, virtual banking, web banking or home banking,
+          is a system that enables customers of a bank or other financial institution to conduct a range
+          of financial transactions through the financial institution's website or mobile app. Since the
+          early 2000s this has become the most common way that customers access their bank accounts.
+        </p>
+        <button class="btn" style="background: #8993a5;; color:#fff; border:0; margin-top:18px; width:120px;"
+          onclick="alert('Get started clicked')">GET STARTED</button>
+      </div>
+
+      <div class="main-right">
+        <img src="https://i.pinimg.com/originals/89/67/92/8967925b9d9141e88ced0a9020bdbc5e.gif" alt="bank gif">
+      </div>
+    </section>
+
+    <section class="features">
+      <div><img class="gif2" src="https://i.pinimg.com/originals/1b/1e/37/1b1e37721cf248b07ae7ed07966df60b.gif" alt=""></div>
+      <div>
+        <h3 style="margin-top:10px;">Variety of payment choices</h3>
+        <p style="color:#000; margin-top:20px; line-height:1.5;">
+          The very purpose of setting up a business is to make profits. And the whole idea of making <br>
+          profits is possible only if your business offers its customers the ability to make <br>
+          With technological advancements in recent years, online payments have become an inseparable <br>
+          part of the e-commerce industry.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer style="background-color: #8993a5;" class="footer">
+    <div style="color: #f7f7f7;">
+      <h5 style="margin:0 0 8px 0;">MY BANK</h5>
+      <p style="color:#0b3d91; font-size:14px; line-height:1.4;">
+        Here you can use rows and columns to organize your footer content. Lorem ipsum dolor sit amet.
+      </p>
+    </div>
+
+    <div>
+      <h5 style="margin-bottom:8px;">My Bank Provides</h5>
+      <ul>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Connect with us</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">History</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5 style="margin-bottom:8px;">Useful links</h5>
+      <ul>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#">Orders</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h5 style="margin-bottom:8px;">Contact</h5>
+      <ul>
+        <li>Germany deuth 10012</li>
+        <li>info@example.com</li>
+        <li>+ 01 234 567 88</li>
+        <li>+ 01 234 567 88</li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
